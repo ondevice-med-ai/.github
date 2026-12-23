@@ -1,0 +1,21 @@
+name: Problem, question or idea
+description: No coding needed. Clinicians and patients are welcome.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. For a security problem or exposed personal data, [write in private](https://github.com/ondevice-med-ai/.github/blob/main/SECURITY.md) instead.
+  - type: textarea
+    id: text
+    attributes:
+      label: What would you like to tell us?
+      description: For a problem, say what you did, what happened and what you expected. For errors in code, add the version and the system.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: There are no patient data here, not even anonymised ones, in the text, files or pictures.
+          required: true
