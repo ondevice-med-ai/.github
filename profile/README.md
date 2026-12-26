@@ -10,6 +10,7 @@ The app is in early development and its code is not public yet. The research and
 | --- | --- | --- | --- |
 | **Rules** | [methodology](https://github.com/ondevice-med-ai/methodology) | The rules, formats and `bench` command shared by all our benchmarks | v0.2.0 |
 | **Benchmark** | [bench-lab-reports](https://github.com/ondevice-med-ai/bench-lab-reports) | Compares ways to read a laboratory report on an ordinary laptop | First results published; next dataset in design |
+| **Package** | [lab-reader](https://github.com/ondevice-med-ai/lab-reader) | Reads the results printed in a PDF report and marks the rows to check | v0.1.0 |
 | **Package** | [lab-normaliser](https://github.com/ondevice-med-ai/lab-normaliser) | Recognises the same lab test under different names, or abstains | v0.2.0 |
 | **Package** | [dicom-viewer](https://github.com/ondevice-med-ai/dicom-viewer) | Will show medical images (DICOM) in 2D and 3D | Specification ready, looking for someone to build it |
 
@@ -24,6 +25,7 @@ The app is in early development and its code is not public yet. The research and
 | You want to… | Go to |
 | --- | --- |
 | Tell us which reading errors matter most to a clinician, or which reports look unrealistic | [bench-lab-reports](https://github.com/ondevice-med-ai/bench-lab-reports#contribute) |
+| Report a PDF layout that is read badly | [lab-reader](https://github.com/ondevice-med-ai/lab-reader#contribute) |
 | Report a lab test that is missing or confused with another | [lab-normaliser](https://github.com/ondevice-med-ai/lab-normaliser#report-a-problem) |
 | Propose a synthetic report or a study on photos, new layouts or other languages | [bench-lab-reports](https://github.com/ondevice-med-ai/bench-lab-reports/blob/main/TASK.md#open-questions) |
 | Build the medical image viewer | [dicom-viewer](https://github.com/ondevice-med-ai/dicom-viewer#contribute) |
