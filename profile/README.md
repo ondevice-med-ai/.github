@@ -10,7 +10,7 @@ The app is in early development and its code is not public yet. The research and
 | --- | --- | --- | --- |
 | **Rules** | [methodology](https://github.com/ondevice-med-ai/methodology) | The rules, formats and `bench` command shared by all our benchmarks | v0.2.0 |
 | **Benchmark** | [bench-lab-reports](https://github.com/ondevice-med-ai/bench-lab-reports) | Compares ways to read a laboratory report on an ordinary laptop | First results published; next dataset in design |
-| **Package** | [lab-reader](https://github.com/ondevice-med-ai/lab-reader) | Reads the results printed in a PDF report and marks the rows to check | v0.1.0 |
+| **Package** | [lab-reader](https://github.com/ondevice-med-ai/lab-reader) | Reads the results printed in a PDF report and marks the rows to check | v0.2.0 |
 | **Package** | [lab-normaliser](https://github.com/ondevice-med-ai/lab-normaliser) | Recognises the same lab test under different names, or abstains | v0.2.0 |
 | **Package** | [dicom-viewer](https://github.com/ondevice-med-ai/dicom-viewer) | Will show medical images (DICOM) in 2D and 3D | Specification ready, looking for someone to build it |
 
